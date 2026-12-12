@@ -4,9 +4,9 @@ I'm a first-year Electronics Engineering student at IIT (BHU) Varanasi.
 
 I'm interested in:
 
-- Algorithms and problem solving
+- Hardware
 - Software engineering
-- Computer systems
+- Computer architecture
 - Artificial intelligence
 
 ## Currently learning
